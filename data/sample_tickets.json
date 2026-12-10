@@ -1,0 +1,11 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "subject": "Account cant log in",
+    "description": "User reports an authentication error after password reset.",
+    "status": "New",
+    "priority": "Medium",
+    "account_name": "Example Co",
+    "account_type": "Customer"
+  }
+]
